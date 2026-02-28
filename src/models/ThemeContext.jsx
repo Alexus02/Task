@@ -5,9 +5,9 @@ export const ThemeContext = createContext();
 export const ThemeProvider = ({ children }) => {
     const [theme, setTheme] = useState(
         ()=> {
-            return localStorage.getItem('theme') || (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+            return localStorage.getItem('theme') || 'dark';
         }
-    ); // Initialize theme from localStorage or system preference
+    ); // Initialize theme from localStorage or default to dark
 
     const toggleTheme = (newTheme) => {
         setTheme(newTheme);
