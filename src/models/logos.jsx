@@ -1,0 +1,15 @@
+import board1 from "../assets/emojis/board-logo-01.png"
+import board2 from "../assets/emojis/board-logo-02.png"
+import board3 from "../assets/emojis/board-logo-03.png"
+import board4 from "../assets/emojis/board-logo-04.png"
+import board5 from "../assets/emojis/board-logo-05.png"  
+import board6 from "../assets/emojis/board-logo-06.png"
+import board7 from "../assets/emojis/board-logo-07.png"
+import board8 from "../assets/emojis/board-logo-08.png"
+import board9 from "../assets/emojis/board-logo-09.png"
+import board10 from "../assets/emojis/board-logo-10.png"
+import board11 from "../assets/emojis/board-logo-11.png"
+import board12 from "../assets/emojis/board-logo-12.png"
+import board13 from "../assets/emojis/board-logo-13.png"
+
+export const logos = [board1, board2, board3, board4, board5, board6, board7, board8, board9, board10, board11, board12, board13];
